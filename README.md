@@ -94,7 +94,6 @@ The report is written to `benchmark/report.md`. Example report:
 | 4 | 1.00 | 1.00 | 1 | 7.9s | sales geography by store regions and countries |
 | 5 | 1.00 | 1.00 | 1 | 7.0s | comparison of 2024 quarters |
 | 6 | 0.94 | 1.00 | 2 | 14.8s | top customers and revenue concentration |
-```
 
 ## Security
 
