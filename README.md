@@ -75,9 +75,6 @@ python -m benchmark.run
 
 Отчёт пишется в `benchmark/report.md`. Пример отчета:
 
-```markdown
-# Benchmark report
-
 - model: `claude-opus-4-8`
 - topics: 6
 - avg groundedness: **0.98**
